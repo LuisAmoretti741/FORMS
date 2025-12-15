@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <form id="my-form" onsubmit="formSubmit(event)">
+        <div>
+            <label for="name">Inserire il nome:</label>
+            <input type="text" name="name" id="name" required minlength="3">
+        </div>
+        <div>
+            <label for="surname">Inserire il cognome:</label>
+            <input type="text" name="surname" id="surname">
+        </div>
+        <div>
+            <label for="yob">Inserire l'anno di nascita:</label>
+            <input type="number" name="yob" id="yob">
+        </div>
+        <div>
+            <label for="gender">Inserire il genere :</label>
+            <select name="gender" id="gender">
+                <option value="">seleziona una opzione</option>
+                <option value="n/a">Non definito</option>
+                <option value="male">Maschio</option>
+                <option value="female">Femmnina</option>
+            </select>
+        </div>
+        <button type="submit">invia</button>
+    </form>
+
+    <!-- <form action="">
+        <label for="fname">First name:</label><br>
+        <input type="number">
+        <input type="text" id="fname" name="fname"><br>
+        <input type="email" name="" id=""><br>
+        <input type="checkbox" name="" id=""><br>
+        <input type="datetime-local" name="" id=""><br>
+        <input type="color" name="" id=""><br>
+        <input type="file" name="" id=""><br>
+        <select name="" id="">
+            <option value="">primo</option>
+            <option value="">secondo</option>
+            <option value="">terzo</option>
+            <option value="">quarto</option>
+        </select>
+        <textarea name="" id=""></textarea><br>
+        <button type="submit">schiccia</button>
+    </form> -->
+
+
+    <h2>trova il tuo pokemon</h2>
+    <form id="poke-form" onsubmit="getPokemon(event)">
+        <div>
+            <div>
+                <!-- <label for="search-string">inserisci il nome del pokemon</label> -->
+                <input type="text" 
+                       name="search-string" 
+                       id="search-string" 
+                       placeholder="nome pokemon"
+                       required
+                       minlength="3">
+                <button type="submit">cerca</button>
+            </div>
+        </div>
+    </form>
+
+    <div id="pokemon-container">
+    </div>
+
+</body>
+<script src="./app.js"></script>
+</html>
